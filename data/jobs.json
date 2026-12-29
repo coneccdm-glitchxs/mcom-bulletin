@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-28T09:17:43.585773+00:00",
+  "generated_at": "2026-12-29T09:02:52.138880+00:00",
   "listings": [
+    {
+      "id": "58ab0da5390a",
+      "source": "Karnataka Careers — M.Com Jobs",
+      "organisation": "KPSC Recruitment",
+      "post": "KAS Group A & B Gazetted Probationers",
+      "qualification": "Degree, Graduation, Post Graduation",
+      "deadline": null,
+      "link": "/kpsc-recruitment-2027-apply-online-for-319-kas-group-a-b-gazetted-probationers-posts/?utm_source=moredetails",
+      "fetched_at": "2026-12-29T09:02:34.532816+00:00"
+    },
     {
       "id": "558046e6cb1d",
       "source": "Karnataka Careers — M.Com Jobs",
@@ -9,7 +19,7 @@
       "qualification": "Degree, BCA, B.Sc, BBM, B.A, B.Com, B.E, M.Com, MCA, MBA",
       "deadline": "28-Dec-2026",
       "link": "/mcc-bank-recruitment-2026-apply-for-29-junior-senior-assistant-posts/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.227903+00:00"
+      "fetched_at": "2026-12-29T09:02:34.533064+00:00"
     },
     {
       "id": "bbaee6cc67c1",
@@ -19,7 +29,7 @@
       "qualification": "B.Sc, Graduation, M.Sc, Masters Degree, MBA, M.Com, Post Graduation Degree/Diploma",
       "deadline": "21-Dec-2026",
       "link": "/ksrlps-recruitment-2026-apply-online-for-37-block-manager-office-assistant-posts/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.228031+00:00"
+      "fetched_at": "2026-12-29T09:02:34.533228+00:00"
     },
     {
       "id": "ddc5f9d8c3f0",
@@ -29,7 +39,7 @@
       "qualification": "Degree, LLB, M.Com/ MBA, CA, B.E/B.Tech",
       "deadline": "08-Oct-2026",
       "link": "/wapcos-recruitment-2026-apply-offline-for-37-young-professional-posts/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.228116+00:00"
+      "fetched_at": "2026-12-29T09:02:34.533367+00:00"
     },
     {
       "id": "99613837b52c",
@@ -39,7 +49,7 @@
       "qualification": "DMLT / B.Sc (MLT) / M.Sc (MLT) / M.Com / CA Inter / ICWA Inter / DRT / DRRT / B.Sc (RT) / B.Sc (Radiography) / BMIT / BMRT",
       "deadline": "12-Sep-2026",
       "link": "/hll-lifecare-recruitment-2026-walk-in-interview-for-various-senior-lab-technician-posts-2/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.228195+00:00"
+      "fetched_at": "2026-12-29T09:02:34.533500+00:00"
     },
     {
       "id": "855230c7d171",
@@ -49,17 +59,7 @@
       "qualification": "CA, MBA, M.Com",
       "deadline": "07-Oct-2026",
       "link": "/csb-recruitment-2026-apply-for-14-young-professional-posts/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.228270+00:00"
-    },
-    {
-      "id": "99613837b52c",
-      "source": "Karnataka Careers — M.Com Jobs",
-      "organisation": "HLL Lifecare Recruitment",
-      "post": "Senior Lab Technician",
-      "qualification": "DMLT / B.Sc (MLT) / M.Sc (MLT) / M.Com / CA Inter / ICWA Inter / DRT / DRRT / B.Sc (RT) / B.Sc (Radiography) / BMIT / BMRT",
-      "deadline": "12-Sep-2026",
-      "link": "/hll-lifecare-recruitment-2026-walk-in-interview-for-various-senior-lab-technician-posts/?utm_source=moredetails",
-      "fetched_at": "2026-12-27T08:07:06.228372+00:00"
+      "fetched_at": "2026-12-29T09:02:34.533629+00:00"
     },
     {
       "id": "pinned-ibps-po-2026",
